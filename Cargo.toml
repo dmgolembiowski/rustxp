@@ -1,0 +1,7 @@
+[workspace]
+members = ["A", "B", "C", "E"]
+resolver = "3"
+# exclude = "D"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
