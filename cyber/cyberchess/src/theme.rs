@@ -1,0 +1,25 @@
+use ratatui::style::Color;
+
+pub const BG: Color = Color::Rgb(5, 5, 15);
+pub const NEON_GREEN: Color = Color::Rgb(57, 255, 20);
+pub const NEON_CYAN: Color = Color::Rgb(0, 255, 255);
+pub const NEON_MAGENTA: Color = Color::Rgb(255, 0, 255);
+pub const NEON_GOLD: Color = Color::Rgb(255, 170, 0);
+pub const DARK_SQUARE: Color = Color::Rgb(15, 25, 15);
+pub const LIGHT_SQUARE: Color = Color::Rgb(10, 58, 58);
+pub const DANGER_RED: Color = Color::Rgb(255, 30, 30);
+pub const _DIM_GREEN: Color = Color::Rgb(20, 80, 10);
+pub const GHOST_CYAN: Color = Color::Rgb(0, 150, 150);
+pub const HIGHLIGHT_FROM: Color = Color::Rgb(80, 40, 0);
+pub const HIGHLIGHT_TO: Color = Color::Rgb(100, 60, 0);
+pub const PREVIEW_FROM: Color = Color::Rgb(0, 40, 80);
+pub const PREVIEW_TO: Color = Color::Rgb(0, 60, 100);
+pub const BORDER: Color = Color::Rgb(30, 80, 30);
+pub const TEXT_DIM: Color = Color::Rgb(60, 100, 60);
+pub const CLOCK_LOW: Color = Color::Rgb(255, 50, 50);
+pub const WHITE_PIECE: Color = Color::Rgb(57, 255, 20);
+pub const BLACK_PIECE: Color = Color::Rgb(255, 0, 255);
+pub const SELECTED_SQUARE: Color = Color::Rgb(0, 100, 100);
+pub const VALID_TARGET: Color = Color::Rgb(30, 90, 30);
+pub const VALID_TARGET_CAPTURE: Color = Color::Rgb(120, 40, 40);
+pub const DRAG_OVERLAY_BG: Color = Color::Rgb(20, 20, 60);
